@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "WalletService": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:28075;http://localhost:28076"
+    }
+  }
+}
